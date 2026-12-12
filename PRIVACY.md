@@ -48,4 +48,4 @@ Material changes to this policy will be published in the Scout Lab repository an
 
 Questions and support requests can be submitted at:
 
-https://github.com/scoutfield/scout-lab/issues
+https://github.com/raishq/scout-lab/issues

@@ -6,9 +6,9 @@
 - Category: Developer Tools
 - Language: English
 - Summary: A focused AI discovery workspace for every new tab.
-- Homepage: https://github.com/scoutfield/scout-lab
-- Support: https://github.com/scoutfield/scout-lab/issues
-- Privacy: https://scoutfield.github.io/scout-lab/privacy.html
+- Homepage: https://github.com/raishq/scout-lab
+- Support: https://github.com/raishq/scout-lab/issues
+- Privacy: https://raishq.github.io/scout-lab/privacy.html
 
 ## Description
 
